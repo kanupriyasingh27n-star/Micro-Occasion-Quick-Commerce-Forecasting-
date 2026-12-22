@@ -125,7 +125,7 @@ The project acknowledges the limitations of proxy data, forecasting uncertainty 
 
 ## Project Information
 
-**Project Type:** Individual Academic AI/ML Application Project
+**Project Type:** Individual Academic AI Application Project
 
 **Domain:** Quick Commerce and Retail Analytics
 
